@@ -18,16 +18,18 @@ The script covers:
 
 The workflow is written for GEO dataset **GSE131907**, a lung adenocarcinoma single cell RNA seq dataset spanning multiple sample sources, including normal lung, primary tumor, lymph node, brain metastasis, pleural effusion, and advanced stage tumor associated samples.
 
-Because the raw count object is large, the dataset itself is not included in this repository.
-
-Expected local input files inside the `data/` folder:
+The analysis in this repository uses the following two downloaded files from the GEO record:
 
 - `GSE131907_Lung_Cancer_raw_UMI_matrix.rds`
 - `GSE131907_Lung_Cancer_cell_annotation.txt`
 
+These files are expected locally inside the `data/` folder.
+
+Because the raw count object is large, the dataset itself is not included in this repository.
+
 ## Notes on execution
 
-The code was tested locally using a reduced execution setup to make sure the full workflow runs end to end. The script is structured so it can be scaled up, but running the full dataset depends on available system memory.
+The code was tested locally using a reduced execution setup to make sure the workflow runs end to end. The script is structured so it can be scaled up, but running the full dataset depends on available system memory.
 
 ## Project files
 
