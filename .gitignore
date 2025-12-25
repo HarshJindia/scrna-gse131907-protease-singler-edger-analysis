@@ -1,0 +1,8 @@
+.Rhistory
+.RData
+.Rproj.user
+data/
+results/
+*.rds
+*.rds.gz
+*.txt.gz
