@@ -1,4 +1,8 @@
-# scRNA seq protease analysis with SingleR and edgeR on GSE131907
+# Lung adenocarcinoma single-cell transcriptomics | GSE131907
+
+**R · Seurat · SingleR · edgeR**
+
+An exploratory public-data workflow for cell-type annotation, expression profiling, and sample-level differential expression.
 
 ## Overview
 
@@ -66,3 +70,14 @@ The workflow is designed to generate:
 ## Why I built this
 
 I wanted a reproducible analysis workflow around a real public scRNA seq dataset that goes beyond basic clustering and includes metadata handling, protease focused analysis, and a simple pseudobulk differential expression step.
+
+## Reproduce the workflow
+
+From the repository root, install the R dependencies and place the two GEO files described above in `data/`.
+
+```bash
+Rscript packages.R
+Rscript full_scRNA_protease_singler_edger_project.R
+```
+
+The analysis writes generated figures and tables to `results/`. The reduced test run is not evidence of validation on the complete dataset, and exploratory associations require independent biological validation.
